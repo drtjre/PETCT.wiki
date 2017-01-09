@@ -4,7 +4,7 @@
 
 * CT Body 3.0 I30f  - soft tissue used in fusion
 * CT Lung 3.0 I50f  - lung kernal
-----------
+++++++
 * PET TK AC         - Attenuation Compensated 
 * PET TK NAC        - not attenuation compensated 
 
@@ -13,7 +13,7 @@
 ### GE Pre2015
 * (3) Standard/Full - diagnostic
 * (5) WB_3D - AC PET
---------------------
++++++
 * (4) Lung
 * (6) NAC for artifact confirmation
 
